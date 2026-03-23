@@ -1,7 +1,7 @@
 export interface Project {
   name: string
   logo: string        // filename only, e.g. "fage.svg"
-  platform: string
+  platform?: string
   role: string
   award?: string
   url: string
